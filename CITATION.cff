@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "Please cite this release and acknowledge the original data providers."
-title: "Prioritizing Stack Overflow answers for software maintenance under a fixed review budget"
+title: "Does recent author activity help prioritize Stack Overflow answers for software maintenance?"
 type: software
-version: "1.1.0"
+version: "1.2.0"
 repository-code: "https://github.com/omkia/IST"
-url: "https://github.com/omkia/IST/tree/v1.1.0"
+url: "https://github.com/omkia/IST/tree/v1.2.0"
 authors:
   - family-names: "Mohammadi Kia"
     given-names: "Omid"

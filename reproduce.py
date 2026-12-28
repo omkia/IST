@@ -19,6 +19,7 @@ STEPS = [
     "ist_review/scope", "ist_review/check_browser", "field/analysis",
     "revision/diagnostics", "revision/tie_checks", "revision/check_results",
     "panel/analyze", "panel/paired", "panel/verify", "panel/capacity", "panel/capacity_check",
+    "temporal/dates", "temporal/replay", "temporal/weighted",
 ]
 GROUPS = {
     "results": "annual age_rates portfolios_expanded decomposition decomposition_age",
@@ -27,6 +28,7 @@ GROUPS = {
     "ist_review/results": "comparisons comparison_summary influence scope_sensitivity",
     "field/results": "effort linked_results trace_coverage",
     "revision/results": "edit_pooled edit_years merge_diagnostics merge_rank_groups tie_sensitivity",
+    "temporal/results": "temporal omissions merge_conditioning weighted",
     "panel/results": "flow_summary outcomes sensitivity project_table omit_one ranks paired paired_omissions capacity direction curve_points",
 }
 OUTPUTS = [Path("legacy_study")/group/(name+".csv") for group, names in GROUPS.items()

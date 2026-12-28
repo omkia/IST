@@ -1,16 +1,18 @@
-# Prioritizing Stack Overflow answers for software maintenance under a fixed review budget
+# Does recent author activity help prioritize Stack Overflow answers for software maintenance?
 
 [Omid Mohammadi Kia](https://orcid.org/0000-0003-2225-4450) and [Mahmood Neshati](https://orcid.org/0000-0002-3953-4857)
 
 Faculty of Computer Science and Engineering, Shahid Beheshti University
 
-[Project panel](legacy_study/panel/README.md) · [Revision audit](legacy_study/revision/README.md) · [Source preparation](legacy_study/README.md) · [Citation](CITATION.cff)
+[Later GitHub sample](legacy_study/temporal/README.md) · [Project panel](legacy_study/panel/README.md) · [Revision audit](legacy_study/revision/README.md) · [Source preparation](legacy_study/README.md) · [Citation](CITATION.cff)
 
 A queue of older answers can be ranked by last year’s votes. Should answers be excluded if the author did not post last year? We compared both rules on the same historical records. The answer depends on the review budget and the outcome a team needs to cover.
 
 ![Coverage curves for 37 GitHub and six GitLab merge citations, showing the dependence of both rules on annual capacity](legacy_study/panel/results/capacity.png)
 
 **40 projects, 43 qualifying merged requests.** At 1,000 places a year, requiring a prior-year post covered three of the 37 GitHub references and unrestricted ranking covered none. At 10,000 places the corresponding expected counts were seven and 9.69. Among six GitLab references they were one and zero. These observations measure citation coverage. They do not measure verified repairs or labor savings.
+
+**A different sampling frame.** On 40 sampled days in 2024–2025, 95 GitHub merges from 95 other repositories qualified. We kept a single April 2024 inventory fixed. The early advantage of requiring author activity did not recur at 1,000 places. At 10,000, the unrestricted rule reached ten citations and the restricted rule eight. Four were shared. Six were unique to unrestricted ranking and four to the restricted list. The comparison became eight versus eight after restricting the last update date. No single sample establishes an advantage across projects. The annual and frozen-list designs remain separate.
 
 **Three Stack Exchange sites.** At 1,000 annual places the activity filter reduced expected subsequent upvotes in all 23 site-years. On Code Review, removing two categories of site-wide change reversed the revision comparison.
 
@@ -19,7 +21,7 @@ A queue of older answers can be ranked by last year’s votes. Should answers be
 Use 64-bit Python 3.14. The archived run used CPython 3.14.5 on Windows. The standard analysis is offline once the dependencies are installed. It does not require credentials, raw archives or model calls.
 
 ```bash
-git clone --branch v1.1.0 --depth 1 https://github.com/omkia/IST.git
+git clone --branch v1.2.0 --depth 1 https://github.com/omkia/IST.git
 cd IST
 python -m venv .venv
 ```
@@ -31,15 +33,15 @@ python -m pip install -r requirements.txt
 python reproduce.py
 ```
 
-The [runner](reproduce.py) verifies the archive, withholds 45 reference outputs and runs 21 scripts in a fresh directory. It compares all regenerated files and checks the original eight source tables, retained for continuity with [version 1.0.1](https://github.com/omkia/IST/tree/v1.0.1). Source-table numbers in the earlier release differ from the current manuscript.
+The [runner](reproduce.py) verifies the archive, withholds 49 reference outputs and runs 24 scripts in a fresh directory. It compares all regenerated files and checks the original eight source tables, retained for continuity with [version 1.0.1](https://github.com/omkia/IST/tree/v1.0.1). Source-table numbers in the earlier release differ from the current manuscript.
 
 | Command | Purpose |
 | --- | --- |
 | `python reproduce.py --verify-only` | Verify hashes without installing packages. |
-| `python reproduce.py --strict` | Require byte equality for all 45 outputs, including vector and raster figures. |
+| `python reproduce.py --strict` | Require byte equality for all 49 outputs, including vector and raster figures. |
 | `python reproduce.py --output reproduced` | Save the calculations in a directory that does not yet exist. |
 
-Keep Python assertions enabled. Numeric tolerances in the default run allow for rounding and formatting differences. If a graphic differs across systems, inspect the regenerated figure. The reference run reproduced 45 of 45 files exactly.
+Keep Python assertions enabled. Numeric tolerances in the default run allow for rounding and formatting differences. If a graphic differs across systems, inspect the regenerated figure. The reference run reproduced 49 of 49 files exactly.
 
 ## Locate the evidence
 
@@ -48,15 +50,16 @@ Keep Python assertions enabled. Numeric tolerances in the default run allow for 
 | Table 1 | [40-project selection](legacy_study/panel/panel.csv) and [search manifest](legacy_study/panel/data/manifest.csv) | [Per-project flow](legacy_study/panel/data/flow.csv) and [outcomes](legacy_study/panel/results/outcomes.csv) |
 | Table 2 and Figure 1 | [Eligible requests](legacy_study/panel/data/items.csv), [prior scores](legacy_study/panel/data/scores.csv) and [capacity calculations](legacy_study/panel/capacity.py) | [Counts and contrasts](legacy_study/panel/results/capacity.csv), [direction changes](legacy_study/panel/results/direction.csv) and [independent verification](legacy_study/panel/capacity_check.py) |
 | Table 3 | [Citation readings](legacy_study/panel/data/context.csv), [file-path counts](legacy_study/panel/data/paths.csv) and [effort screen](legacy_study/panel/data/issue_time.csv) | [Subgroups](legacy_study/panel/results/paired.csv), [sensitivity](legacy_study/panel/results/sensitivity.csv) and [omissions](legacy_study/panel/results/paired_omissions.csv) |
-| Table 4 | [Site and year lists](legacy_study/audit/results/site_lists.csv) | [Original source Table 6](paper_tables.md) and [table checks](check_tables.py) |
-| Table 5 | [Benchmarks](legacy_study/ist_review/benchmarks.py) | [Vote comparisons](legacy_study/ist_review/results/comparison_summary.csv) and [tie bounds](legacy_study/evidence/results/verified_bounds.csv) |
-| Table 6 | [Body changes](legacy_study/revision/data/body_counts.csv) | [Revision totals](legacy_study/revision/results/edit_pooled.csv) and [tie diagnostics](legacy_study/revision/results/tie_sensitivity.csv) |
+| Table 4 and Supplement S10 | [Sampling plan](legacy_study/temporal/PLAN.md), [frozen score frequencies](legacy_study/temporal/data/histogram.csv) and [linked requests](legacy_study/temporal/data/requests.csv) | [Later rankings](legacy_study/temporal/results/temporal.csv), [sampling uncertainty](legacy_study/temporal/results/weighted.csv) and [selection on merge status](legacy_study/temporal/results/merge_conditioning.csv) |
+| Table 5 | [Site and year lists](legacy_study/audit/results/site_lists.csv) | [Original source Table 6](paper_tables.md) and [table checks](check_tables.py) |
+| Table 6 | [Benchmarks](legacy_study/ist_review/benchmarks.py) | [Vote comparisons](legacy_study/ist_review/results/comparison_summary.csv) and [tie bounds](legacy_study/evidence/results/verified_bounds.csv) |
+| Table 7 | [Body changes](legacy_study/revision/data/body_counts.csv) | [Revision totals](legacy_study/revision/results/edit_pooled.csv) and [tie diagnostics](legacy_study/revision/results/tie_sensitivity.csv) |
 | Technical screen and Supplements S2–S4 | [Two AI passes](legacy_study/audit/results/confusion.csv) and [recorded checks](legacy_study/ist_review/README.md) | [Estimates](legacy_study/evidence/results/precise.csv) and [sensitivity](legacy_study/ist_review/results/scope_sensitivity.csv) |
 | Original project and Supplement S5 | [Earlier field sample](legacy_study/field/README.md) | [17 original merges](legacy_study/revision/results/merge_diagnostics.csv) and [effort](legacy_study/field/results/effort.csv) |
 
 ## Scope and reproducibility
 
-The earlier project gitlab-org/gitlab is separate from the 40-project panel. [Supplementary panel notes](legacy_study/panel/README.md) explain the frozen extract and the optional, network-dependent reconstruction. We removed direct account, answer and request identifiers from the new case-level extracts. Public facts may still be linkable. The AI assessment of 180 answers and the exploratory reading of 43 references are separate procedures. The numerical agreement statistics compare two model passes only.
+The [previous release](https://github.com/omkia/IST/tree/v1.1.0) retains the original panel and capacity checks. The earlier project gitlab-org/gitlab is separate from the 40-project panel. [Supplementary panel notes](legacy_study/panel/README.md) explain the frozen extract and the optional, network-dependent reconstruction. We removed direct account, answer and request identifiers from the new case-level extracts. Public facts may still be linkable. The AI assessment of 180 answers and the exploratory reading of 43 references are separate procedures. The numerical agreement statistics compare two model passes only.
 
 ## Data provenance and scope
 
@@ -66,6 +69,6 @@ The earlier project gitlab-org/gitlab is separate from the 40-project panel. [Su
 
 ## Citation
 
-Mohammadi Kia, O., and Neshati, M. (2026). *Prioritizing Stack Overflow answers for software maintenance under a fixed review budget*. Replication materials, version 1.1.0. [GitHub](https://github.com/omkia/IST/tree/v1.1.0).
+Mohammadi Kia, O., and Neshati, M. (2026). *Does recent author activity help prioritize Stack Overflow answers for software maintenance?*. Replication materials, version 1.2.0. [GitHub](https://github.com/omkia/IST/tree/v1.2.0).
 
 Use the [citation metadata](CITATION.cff) and identify the tag or exact commit. Cite the source data providers when using their material. Source-specific terms continue to apply. No blanket license is granted for third-party content.
