@@ -1,0 +1,16 @@
+{
+  "softwareengineering": {
+    "url": "https://archive.org/download/stackexchange/softwareengineering.stackexchange.com.7z",
+    "size": "363040159",
+    "mtime": "1712443332",
+    "sha1": "164eb3ffadd794221f7be21c3b20759538be56af",
+    "sha256": "32d2b7ee7a3a8be2e53b4dbf80550ff272d5a9a0588b48dcab4085b3c7992cdf"
+  },
+  "codereview": {
+    "url": "https://archive.org/download/stackexchange/codereview.stackexchange.com.7z",
+    "size": "508596604",
+    "mtime": "1712444390",
+    "sha1": "97225c019752395a1753051370dcfa3075048def",
+    "sha256": "8cbb9f7048d9622353541f83c6160a32472622af313e31dbf99f327457d81806"
+  }
+}

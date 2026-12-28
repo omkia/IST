@@ -1,0 +1,9 @@
+source,posted,items,completed,logged_items,defects,bug_done,verified,lag_negative,labeled,labeled_done
+cloud,False,2,0,1,2,0,0,0,2,0
+cloud,True,2,0,0,2,0,0,0,2,0
+issue,False,25,18,0,10,10,0,0,14,11
+issue,True,38,32,0,16,16,0,0,19,19
+jira,False,11,5,1,7,3,0,1,7,3
+jira,True,19,7,1,13,6,0,0,13,6
+mr,False,6,6,0,2,2,6,0,5,5
+mr,True,14,11,0,3,2,11,0,7,6

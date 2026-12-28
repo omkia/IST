@@ -1,0 +1,54 @@
+seen_rows 59819048
+kept 59705427
+questions 24101803
+answers 35603624
+skipped_nonpositive 0
+skipped_artificial_post 0
+skipped_bad_row 0
+missing_owner 928443
+owner_sentinel 0
+community_wiki 132485
+answers_missing_parent 0
+questions_with_tags 24101803
+min_creation 2008-07-31T21:42:52.667
+max_creation 2024-03-31T23:59:19.670
+skipped_type 3 orphan_wiki 167
+skipped_type 4 tag_wiki_excerpt 56547
+skipped_type 5 tag_wiki 56546
+skipped_type 6 moderator_nomination 354
+skipped_type 7 wiki_placeholder 5
+skipped_type 8 privilege_wiki 2
+year 2008 answer 208297
+year 2008 question 57376
+year 2009 answer 927567
+year 2009 question 340917
+year 2010 answer 1452282
+year 2010 question 689583
+year 2011 answer 2259648
+year 2011 question 1181811
+year 2012 answer 2817592
+year 2012 question 1619574
+year 2013 answer 3308541
+year 2013 question 2028049
+year 2014 answer 3191786
+year 2014 question 2128799
+year 2015 answer 3138609
+year 2015 question 2191629
+year 2016 answer 3067140
+year 2016 question 2197115
+year 2017 answer 2898894
+year 2017 question 2112176
+year 2018 answer 2547914
+year 2018 question 1885077
+year 2019 answer 2390749
+year 2019 question 1762223
+year 2020 answer 2435553
+year 2020 question 1864330
+year 2021 answer 1994295
+year 2021 question 1544773
+year 2022 answer 1726972
+year 2022 question 1351183
+year 2023 answer 1045291
+year 2023 question 954577
+year 2024 answer 192494
+year 2024 question 192611

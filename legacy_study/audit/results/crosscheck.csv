@@ -1,0 +1,11 @@
+pass,target,max_point_discrepancy_pp,alt_bootstrap_max_endpoint_difference_pp
+status_a,incorrect,0.0,0.0149
+status_a,limited_or_incorrect,0.0,0.094
+status_b,incorrect,0.0,0.0765
+status_b,limited_or_incorrect,0.0,0.0693
+synthesis,incorrect,0.0,0.3581
+synthesis,limited_or_incorrect,0.0,0.1208
+strict,incorrect,0.0,0.0575
+strict,limited_or_incorrect,0.0,0.0758
+follow_up,edited,0.0,0.8645
+follow_up,question_edited,0.0,0.0

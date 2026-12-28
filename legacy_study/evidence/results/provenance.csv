@@ -1,0 +1,7 @@
+input,catalog_modified_utc,bytes,catalog_sha1,local_sha256,basis,retained_rows
+stackoverflow.com-Posts.7z,2024-04-07T11:06:02+00:00,23026928274,ea0b89fea1848593028a368b2bea046df9e835ef,,catalog only,
+stackoverflow.com-Votes.7z,2024-04-06T20:36:07+00:00,2202885100,6a95eba12b5593f7f3f940af7f87256f008f3ba9,,catalog only,
+codereview.stackexchange.com.7z,2024-04-06T22:59:50+00:00,508596604,97225c019752395a1753051370dcfa3075048def,8cbb9f7048d9622353541f83c6160a32472622af313e31dbf99f327457d81806,archive verified,
+softwareengineering.stackexchange.com.7z,2024-04-06T22:42:12+00:00,363040159,164eb3ffadd794221f7be21c3b20759538be56af,32d2b7ee7a3a8be2e53b4dbf80550ff272d5a9a0588b48dcab4085b3c7992cdf,archive verified,
+posts.csv,,4082046525,,9a515c298a84ea8eec4b238e3ca26dbe47ca5104b82a1d68d928cde1b44fd844,retained CSV verified,59705427
+votes.csv,,10834594960,,fb5ce3fe1668e42961f77771c7d9eef3eb5c159d359d74797e541d1b91146491,retained CSV verified,238984011

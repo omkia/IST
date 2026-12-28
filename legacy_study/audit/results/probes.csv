@@ -1,0 +1,21 @@
+case,operative_claim,result
+R001,Percent-decoded UTF-8 keeps the plus sign under unquote,consistent
+R016,Unlink with a missing-file allowance handles presence and absence,consistent
+R026,"Environment mapping distinguishes present, missing and fallback values",consistent
+R042,Cartesian product enumerates all four pairs,consistent
+R051,Opening for write or truncating to zero clears a disposable file,consistent
+R055,Materialized dictionary values are a list snapshot,consistent
+R070,Enumerating from one associates the requested indices,consistent
+R106,Dictionary union gives precedence to the right mapping,consistent
+R106,The right mapping wins for ChainMap too,counterexample
+R116,Disjointness detects a common hashable value,consistent
+R118,NumPy produces balanced sizes and retains order,consistent
+R121,UTF-8 signature handling strips a leading byte order mark,consistent
+R133,Slots on a direct object subclass can prevent new instance keys,consistent
+R136,Conditional construction changes each matching value,consistent
+R141,A single capture yields strings while iterator entries retain full matches,consistent
+R147,Adding text directly to an integer raises a type error,consistent
+R147,Every change of numeric type requires an explicit conversion,counterexample
+R151,Assignment to a property without a setter raises an attribute error,consistent
+R175,Container display uses the representation of a datetime element,consistent
+R177,"Access flags, initial position and truncation in six text modes",consistent

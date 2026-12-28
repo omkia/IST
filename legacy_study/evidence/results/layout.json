@@ -1,0 +1,25 @@
+{
+    "engine":  "PresentationFramework, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35",
+    "OS":  "Microsoft Windows NT 10.0.26300.0",
+    "unit":  "device independent pixels",
+    "R101":  {
+                 "short":  10,
+                 "tall":  -22
+             },
+    "R152":  {
+                 "short":  {
+                               "content":  43.983333333333334,
+                               "child":  43.983333333333334,
+                               "parent":  75,
+                               "parentClip":  false,
+                               "ownClip":  false
+                           },
+                 "long":  {
+                              "content":  219.91666666666669,
+                              "child":  219.91666666666669,
+                              "parent":  75,
+                              "parentClip":  true,
+                              "ownClip":  false
+                          }
+             }
+}

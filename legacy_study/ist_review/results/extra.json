@@ -1,0 +1,17 @@
+{
+  "python": "3.14.5",
+  "tuple_write": "AttributeError",
+  "property_write": "AttributeError",
+  "tuple_values": [
+    3,
+    7
+  ],
+  "sdk": "8.0.424",
+  "compiler": "4.11.0-3.25569.22 (3fb752d4)",
+  "declaration_7.3": [
+    "CS8370"
+  ],
+  "declaration_8.0": "success",
+  "block_7.3": "success",
+  "block_8.0": "success"
+}

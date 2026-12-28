@@ -1,0 +1,36 @@
+{
+  "node": "v24.10.0",
+  "versions": {
+    "jsdom": "26.1.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "formik": "2.4.5"
+  },
+  "out": [
+    {
+      "id": "R020",
+      "observed": "0.47 (price fraction)",
+      "control": "52.50% off"
+    },
+    {
+      "id": "R038",
+      "observed": "Reset clicked: 1 reset, 0 submits",
+      "control": "Submit clicked: 1 submit"
+    },
+    {
+      "id": "R057",
+      "observed": "2 records retained",
+      "control": "1 retained with matching case"
+    },
+    {
+      "id": "R073",
+      "observed": "Clock year 2023 for three offsets",
+      "control": "Input year 2011 for each offset"
+    },
+    {
+      "id": "R166",
+      "observed": "Number stored under pear",
+      "control": "Whole record retrieved by identity"
+    }
+  ]
+}

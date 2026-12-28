@@ -1,0 +1,117 @@
+R001|https://docs.python.org/3.12/library/urllib.parse.html#urllib.parse.unquote|unquote ( string
+R001|https://raw.githubusercontent.com/python/cpython/v2.7.18/Lib/urllib.py|def unquote(
+R002|https://man7.org/linux/man-pages/man1/bash.1.html|echo [ -neE
+R003|https://docs.python.org/3.12/library/unittest.mock.html#unittest.mock.Mock.side_effect|called with the same arguments
+R004|https://learn.microsoft.com/en-us/sql/t-sql/queries/select-into-clause-transact-sql|creates a new table
+R004|https://learn.microsoft.com/en-us/sql/relational-databases/tables/delete-columns-from-a-table|DROP COLUMN
+R005|https://html.spec.whatwg.org/multipage/nav-history-apis.html#dom-history-pushstate|pushState(
+R009|https://raw.githubusercontent.com/ReactiveX/rxjs/7.8.1/src/internal/BehaviorSubject.ts|initial value
+R009|https://raw.githubusercontent.com/ReactiveX/rxjs/7.8.1/src/internal/ReplaySubject.ts|buffer
+R011|https://tc39.es/ecma262/2023/multipage/indexed-collections.html#sec-array.prototype.splice|Array.prototype.splice (~2
+R013|https://learn.microsoft.com/en-us/dotnet/api/system.tuple.create|2-tuple
+R015|https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays|zero indexed
+R015|https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1.add|end of the
+R017|https://git-scm.com/docs/git-clone|empty
+R018|https://www.debian.org/releases/|bullseye
+R018|https://github.com/nodejs/docker-node/blob/main/README.md|Alpine Linux
+R020|https://tc39.es/ecma262/2023/multipage/numbers-and-dates.html#sec-number.prototype.tofixed|Number.prototype.toFixed (~2
+R021|https://api.jquery.com/event.stopPropagation/|bubbling
+R024|https://react.dev/reference/react/useEffect|dependencies have changed
+R024|https://reactrouter.com/6.30.1/hooks/use-location|location.search~2
+R025|https://stat.ethz.ch/R-manual/R-devel/library/base/html/names.html|names(x)
+R026|https://docs.python.org/3.12/library/os.html#os.getenv|Return the value of the environment variable
+R029|https://raw.githubusercontent.com/theskumar/python-dotenv/v1.0.0/README.md|override
+R032|https://docs.npmjs.com/cli/v10/using-npm/config/#strict-ssl|SSL key validation
+R033|https://api.flutter.dev/flutter/foundation/kIsWeb-constant.html|compiled
+R033|https://api.dart.dev/dart-io/Platform-class.html|isAndroid
+R037|https://html.spec.whatwg.org/multipage/form-elements.html#dom-select-value|first selected
+R040|https://man7.org/linux/man-pages/man1/bash.1.html|not IFS whitespace
+R040|https://man7.org/linux/man-pages/man1/bash.1.html|array variable aname
+R041|https://developer.android.com/topic/libraries/view-binding|ID
+R042|https://docs.python.org/3.12/library/itertools.html#itertools.product|Cartesian product
+R045|https://www.rfc-editor.org/rfc/rfc8259.txt|object = begin-object
+R050|https://docs.oracle.com/javase/specs/jls/se17/html/jls-8.html#jls-8.9|identity comparison
+R052|https://learn.microsoft.com/en-us/dotnet/api/system.string.join|IEnumerable<T>~2
+R054|https://www.postgresql.org/docs/16/sql-insert.html|zero or more rows
+R055|https://docs.python.org/3.12/library/stdtypes.html#dict.values|view of the dictionary’s values
+R057|https://tc39.es/ecma262/2023/multipage/ordinary-and-exotic-objects-behaviours.html#sec-ordinaryget|parent is null
+R060|https://eel.is/c++draft/class.static.data|inline static~2
+R062|https://www.w3.org/TR/1999/REC-xpath-19991116/|first in document order~4
+R064|https://man7.org/linux/man-pages/man1/bash.1.html|Expands to the exit status
+R068|https://pandas.pydata.org/pandas-docs/version/2.1/reference/api/pandas.DataFrame.astype.html|specified dtype
+R070|https://docs.python.org/3.12/library/functions.html#enumerate|count (from
+R072|https://developer.chrome.com/docs/devtools/javascript/source-maps|original
+R074|https://tc39.es/ecma262/2023/multipage/structured-data.html#sec-json.stringify|SerializeJSONArray~4
+R075|https://learn.microsoft.com/en-us/dotnet/api/system.datetime.op_subtraction|time interval
+R075|https://learn.microsoft.com/en-us/dotnet/api/system.timespan.totaldays|fractional days
+R076|https://intellij-support.jetbrains.com/hc/en-us/community/posts/21019900921874--Use-plugin-registry-Checkbox-not-available|removed from Maven 3
+R077|https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-versioning|7.3
+R082|https://developer.android.com/reference/android/util/Log|verbosity
+R087|https://learn.microsoft.com/en-us/dotnet/api/system.hashcode.combine|Combines two
+R091|https://learn.microsoft.com/en-us/sql/relational-databases/system-stored-procedures/sp-rename-transact-sql|one-part
+R092|https://nextjs.org/docs/pages/api-reference/config/next-config-js/distDir|build directory
+R093|https://gcc.gnu.org/onlinedocs/gcc/Designated-Inits.html|omitted
+R093|https://gcc.gnu.org/onlinedocs/gcc/Compound-Literals.html|expression
+R095|https://doc.rust-lang.org/1.74.0/std/fs/fn.read_dir.html|iterator
+R096|https://www.w3.org/TR/referrer-policy/#referrer-policy-no-referrer|omit
+R097|https://www.gnu.org/software/bash/manual/html_node/Shell-Parameter-Expansion.html|lowercase
+R101|https://www.w3.org/TR/css-transforms-1/#transform-functions|height of the reference box
+R105|https://learn.microsoft.com/en-us/dotnet/framework/configure-apps/redirect-assembly-versions|can redirect
+R107|https://git-scm.com/docs/git-log|graphical
+R110|https://www.w3.org/TR/css-ui-4/#appearance-switching|primitive appearance
+R112|https://www.gnu.org/software/bash/manual/html_node/Conditional-Constructs.html|first pattern
+R114|https://html.spec.whatwg.org/multipage/scripting.html#attr-script-defer|finished parsing
+R116|https://docs.python.org/3.12/library/stdtypes.html#frozenset.isdisjoint|elements in common
+R118|https://numpy.org/doc/1.26/reference/generated/numpy.array_split.html|length
+R124|https://pandas.pydata.org/pandas-docs/version/2.1/user_guide/indexing.html#setting-with-enlargement|enlargement~2
+R125|https://zsh.sourceforge.io/Doc/Release/Files.html|.zprofile
+R125|https://man7.org/linux/man-pages/man1/bash.1.html|.bash_profile
+R126|https://www.postgresql.org/docs/16/rangetypes.html|An inclusive
+R127|https://www.typescriptlang.org/docs/handbook/release-notes/typescript-3-7.html|null or undefined
+R129|https://xhr.spec.whatwg.org/#the-send()-method|safely extracting
+R130|https://raw.githubusercontent.com/mirror/make/4.4.1/doc/make.texi|Every environment variable
+R131|https://tc39.es/ecma262/2023/multipage/indexed-collections.html#sec-array.prototype.sort|stable
+R134|https://git-scm.com/docs/gitsubmodules|gitlink
+R134|https://raw.githubusercontent.com/git/git/v2.43.0/contrib/subtree/git-subtree.txt|subdirectory
+R135|https://raw.githubusercontent.com/coreutils/coreutils/v9.4/doc/coreutils.texi|searched for according to
+R136|https://docs.python.org/3.12/reference/expressions.html#conditional-expressions|first evaluates~3
+R137|https://doc.rust-lang.org/1.74.0/std/result/enum.Result.html#method.unwrap|fn unwrap (
+R137|https://doc.rust-lang.org/1.74.0/std/option/enum.Option.html#method.unwrap|fn unwrap (
+R140|https://v2.vuejs.org/v2/guide/events.html|$event
+R141|https://docs.python.org/3.12/library/re.html#re.findall|groups are present
+R142|https://www.w3.org/TR/css-color-4/#hex-notation|hash-token
+R144|https://git-scm.com/docs/git-merge|descendant
+R145|https://pandas.pydata.org/pandas-docs/version/2.1/user_guide/text.html|astype
+R147|https://docs.python.org/3.12/library/stdtypes.html#numeric-types-int-float-complex|mixed arithmetic
+R147|https://docs.python.org/3.12/reference/simple_stmts.html#assignment-statements|rebound
+R149|https://learn.microsoft.com/en-us/dotnet/api/system.reflection.reflectiontypeloadexception.loaderexceptions|class loader
+R151|https://docs.python.org/3.12/library/collections.html#collections.namedtuple|tuple subclass
+R151|https://docs.python.org/3.12/library/functions.html#property|fset
+R155|https://docs.docker.com/engine/security/|trusted users
+R156|https://pip.pypa.io/en/stable/user_guide/#user-installs|user scheme
+R157|https://docs.oracle.com/javase/specs/jls/se17/html/jls-4.html#jls-4.2.3|unordered
+R161|https://unicode.org/reports/tr35/tr35-dates.html|MMM d, y
+R162|https://www.w3.org/TR/css-position-3/#sticky-pos|nearest scrollport
+R166|https://tc39.es/ecma262/2023/multipage/indexed-collections.html#sec-array.prototype.reduce|accumulator
+R167|https://docs.oracle.com/javase/specs/jls/se17/html/jls-8.html#jls-8.4.8.1|overrides from~2
+R174|https://jqlang.org/manual/v1.6/|array/object value iterator
+R178|https://tc39.es/ecma262/2023/multipage/fundamental-objects.html#sec-object.assign|Object.assign (~2
+R178|https://tc39.es/ecma262/2023/multipage/ecmascript-language-expressions.html#sec-object-initializer|CopyDataProperties~2
+R180|https://bkladh.blogspot.com/2013/12/interview-with-dennis-ritchie-bjarne.html|personal choice
+R038|https://html.spec.whatwg.org/multipage/form-control-infrastructure.html#resetting-a-form|resetting a form~2
+R073|https://tc39.es/ecma262/2023/multipage/numbers-and-dates.html#sec-date-constructor|If numberOfArgs
+R152|https://developer.mozilla.org/en-US/docs/Web/API/Element/scrollWidth|overflowing
+R038|https://raw.githubusercontent.com/jaredpalmer/formik/formik%402.4.5/packages/formik/src/Form.tsx|onReset~2
+R101|https://www.w3.org/TR/css-position-3/#insets|percentage relative to the containing
+R087|https://learn.microsoft.com/en-us/dotnet/api/system.object.gethashcode|XOR
+R151|https://docs.python.org/3.12/library/stdtypes.html#tuples|Tuples are immutable
+R076|https://maven.apache.org/plugin-tools-archives/plugin-tools-3.5.2/maven-plugin-plugin/updateRegistry-mojo.html|removed from Maven 3
+R180|https://www.oracle.com/java/technologies/simple-familiar.html|operator overloading
+R060|https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0386r2.pdf|inline static
+R157|https://docs.oracle.com/cd/E19957-01/816-2464/ncg_goldberg.html|unordered
+R001|https://raw.githubusercontent.com/python/cpython/v2.7.18/Doc/library/stdtypes.rst|str.decode
+R101|https://www.w3.org/TR/css-overflow-3/|unreachable scrollable overflow
+R152|https://www.w3.org/TR/css-overflow-3/|inline content
+R005|https://html.spec.whatwg.org/multipage/nav-history-apis.html#can-have-its-url-rewritten|Differences in path
+R068|https://raw.githubusercontent.com/pandas-dev/pandas/v2.1.4/pandas/core/strings/accessor.py|Can only use .str accessor~2
+R087|https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/checked-and-unchecked|unchecked context

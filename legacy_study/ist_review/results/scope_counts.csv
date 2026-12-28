@@ -1,0 +1,8 @@
+stratum,finding,size
+restricted_only,boundary,1
+restricted_only,different,2
+restricted_only,environment,1
+shared,boundary,1
+shared,different,1
+shared,environment,3
+unrestricted_only,environment,1

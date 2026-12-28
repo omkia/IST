@@ -1,0 +1,46 @@
+kept 238984011
+skipped_nonpositive 0
+skipped_artificial_post 0
+skipped_bad_row 0
+rows_with_user_id 291870
+rows_with_bounty 465993
+min_creation 2008-07-31T00:00:00.000
+max_creation 2024-03-31T00:00:00.000
+type 1 accepted 12444260
+type 2 upvote 183214102
+type 3 downvote 24677105
+type 4 offensive 15777
+type 5 favorite 221
+type 6 close 1235768
+type 7 reopen 5379
+type 8 bounty_start 291649
+type 9 bounty_close 290786
+type 10 deletion 10363283
+type 11 undeletion 553114
+type 12 spam 79803
+type 13 inform_moderator 112
+type 15 moderator_review 1167854
+type 16 approve_edit 4425618
+type 19 other 188447
+type 29 other 5993
+type 30 other 14590
+type 31 other 85
+type 32 other 5030
+type 33 other 5035
+year 2008 884803
+year 2009 3439931
+year 2010 5138310
+year 2011 8656908
+year 2012 13411959
+year 2013 17642251
+year 2014 17994116
+year 2015 20329367
+year 2016 21725933
+year 2017 21696555
+year 2018 20695565
+year 2019 19845510
+year 2020 20142549
+year 2021 18022050
+year 2022 15851534
+year 2023 11209693
+year 2024 2296977

@@ -1,0 +1,17 @@
+pass,stratum,valid,limited,incorrect,indeterminate,unavailable
+status_a,shared,39,11,5,5,0
+status_a,unrestricted_only,43,14,2,1,0
+status_a,restricted_only,44,10,2,4,0
+status_a,all,126,35,9,10,0
+status_b,shared,38,11,7,4,0
+status_b,unrestricted_only,42,13,4,1,0
+status_b,restricted_only,43,11,4,2,0
+status_b,all,123,35,15,7,0
+synthesis,shared,38,12,5,5,0
+synthesis,unrestricted_only,42,13,4,1,0
+synthesis,restricted_only,42,12,2,4,0
+synthesis,all,122,37,11,10,0
+strict,shared,38,10,5,7,0
+strict,unrestricted_only,42,12,2,4,0
+strict,restricted_only,42,9,2,7,0
+strict,all,122,31,9,18,0

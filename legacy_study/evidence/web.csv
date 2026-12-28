@@ -1,0 +1,8 @@
+case,url,title,date,method
+R033,https://api.dart.dev/dart-io/Platform-class.html,Dart Platform class,2026-12-28,web direct
+R041,https://developer.android.com/topic/libraries/view-binding,Android View binding,2026-12-28,web direct
+R072,https://developer.chrome.com/docs/devtools/javascript/source-maps,Chrome DevTools source maps,2026-12-28,web direct
+R076,https://intellij-support.jetbrains.com/hc/en-us/community/posts/21019900921874--Use-plugin-registry-Checkbox-not-available,JetBrains support response of 2 September 2024,2026-12-28,web indexed reply
+R082,https://developer.android.com/reference/android/util/Log,Android Log,2026-12-28,web direct
+R180,https://bkladh.blogspot.com/2013/12/interview-with-dennis-ritchie-bjarne.html,C family interview with Ritchie Stroustrup and Gosling (reprint),2026-12-28,web indexed interview reprint
+R060,https://www.open-std.org/jtc1/sc22/wg21/docs/papers/2016/p0386r2.pdf,WG21 P0386R2 inline variables p. 4,2026-12-28,web direct PDF
