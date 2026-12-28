@@ -17,6 +17,8 @@ STEPS = [
     "evidence/sensitivity", "evidence/precision", "evidence/ties",
     "evidence/check_bounds", "ist_review/benchmarks", "ist_review/stability",
     "ist_review/scope", "ist_review/check_browser", "field/analysis",
+    "revision/diagnostics", "revision/tie_checks", "revision/check_results",
+    "panel/analyze", "panel/paired", "panel/verify", "panel/capacity", "panel/capacity_check",
 ]
 GROUPS = {
     "results": "annual age_rates portfolios_expanded decomposition decomposition_age",
@@ -24,11 +26,15 @@ GROUPS = {
     "evidence/results": "sensitivity precise ties verified_bounds",
     "ist_review/results": "comparisons comparison_summary influence scope_sensitivity",
     "field/results": "effort linked_results trace_coverage",
+    "revision/results": "edit_pooled edit_years merge_diagnostics merge_rank_groups tie_sensitivity",
+    "panel/results": "flow_summary outcomes sensitivity project_table omit_one ranks paired paired_omissions capacity direction curve_points",
 }
 OUTPUTS = [Path("legacy_study")/group/(name+".csv") for group, names in GROUPS.items()
            for name in names.split()]
 OUTPUTS += [Path("legacy_study/figures")/(name+"."+fmt)
             for name in ("recognition", "vintages") for fmt in ("pdf","png")]
+
+OUTPUTS += [Path("legacy_study/panel/results/capacity."+fmt) for fmt in ("pdf","png")]
 
 def verify_release():
     files = set()

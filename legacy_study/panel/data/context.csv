@@ -1,0 +1,44 @@
+row,attribution,reading
+3,0,example of recurring user question
+12,1,credits technique for sizing a README image
+14,0,disclaims using a cited optimization
+15,0,comparison of documentation wording
+17,0,bare via without an explicit description of what was taken
+20,0,general help without specific credited change
+22,1,credits a documentation example
+23,1,credits code for search fix
+26,1,credits technique for clickable search rows
+28,0,citation adjacent to choice without explicit attribution
+29,0,cross-reference only
+31,1,credits example as basis of documentation
+33,0,link in demonstration without express derivation
+35,0,background on shell parameter expansion
+36,1,credits algorithm as basis for vectorization
+37,0,background on compiler diagnostics
+42,1,credits method to locate common ancestor
+43,0,explanation of linker behavior
+44,0,example of problem to prevent
+46,0,question about attribution
+49,1,credits figure formatting change
+50,0,background on encoding
+51,0,background on socket reuse
+57,0,illustration of input error
+60,1,explicit inspiration for enhancement
+65,0,request for permission to use a solution
+66,0,reference list only
+68,0,background information
+71,0,earlier request for functionality
+73,0,explanation of sparse matrix structure
+75,1,credits alternative implementation
+76,0,motivation without attribution of a solution
+78,0,repository permissions aside
+81,0,background on texture format support
+82,1,credits CI solution
+83,0,example to caution against
+85,0,explanation of language scope
+92,0,documentation reference only
+93,0,platform-specific command reference
+94,0,reference list only
+97,0,background on exit codes
+102,0,numbered reference after build error
+103,0,background on operator behavior

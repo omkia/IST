@@ -1,0 +1,14 @@
+platform,first,last,larger
+GitHub,1000,1624,Posted
+GitHub,1625,2152,equal
+GitHub,2153,4646,Posted
+GitHub,4647,5527,equal
+GitHub,5528,6710,Full
+GitHub,6711,6932,equal
+GitHub,6933,100000,Full
+GitLab,1000,9493,equal
+GitLab,9494,16058,Posted
+GitLab,16059,32085,equal
+GitLab,32086,53361,Posted
+GitLab,53362,64525,equal
+GitLab,64526,100000,Full

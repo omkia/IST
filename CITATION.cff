@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "Please cite this release and acknowledge the original data providers."
-title: "Whose answers still earn votes? Measuring recognition after posting gaps in three software communities"
+title: "Prioritizing Stack Overflow answers for software maintenance under a fixed review budget"
 type: software
-version: "1.0.1"
+version: "1.1.0"
 repository-code: "https://github.com/omkia/IST"
-url: "https://github.com/omkia/IST/tree/v1.0.1"
+url: "https://github.com/omkia/IST/tree/v1.1.0"
 authors:
   - family-names: "Mohammadi Kia"
     given-names: "Omid"
