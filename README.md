@@ -16,10 +16,10 @@ The repository reproduces the article’s quantitative analysis from grouped obs
 
 ## Quick start
 
-Use 64-bit Python 3.14. The reference run used CPython 3.14.5 on Windows. The commands below select the version used for the article.
+Use 64-bit Python 3.14. The reference run used CPython 3.14.5 on Windows. Version 1.0.1 pins the plotting dependencies as well as the analysis libraries. The data and calculations are unchanged from 1.0.0.
 
 ```bash
-git clone --branch v1.0.0 --depth 1 https://github.com/omkia/IST.git
+git clone --branch v1.0.1 --depth 1 https://github.com/omkia/IST.git
 cd IST
 python -m venv .venv
 ```
@@ -46,7 +46,7 @@ Rebuilt 27 outputs. Exact file matches: 27/27.
 | `python reproduce.py --strict` | Require byte equality for all 27 regenerated files. |
 | `python check_tables.py` | Check the supplied tables and selected headline counts without rerunning the simulations. |
 
-Keep Python assertions enabled. The ordinary run requires matching column names, row order and text. It allows numeric differences up to `1e-9` in relative or absolute terms and requires exact agreement at manuscript precision. Plot rendering may vary by system. A warning about different figure bytes calls for visual comparison. Use strict mode to make any such difference fail the run.
+Keep Python assertions enabled. The ordinary run checks column names, row order and text. It allows numeric differences up to `1e-9` in relative or absolute terms and requires exact agreement at manuscript precision. Plot rendering may vary by system. A warning about different figure bytes calls for visual comparison. Use strict mode to make any such difference fail the run.
 
 ## Find a result
 
@@ -80,6 +80,6 @@ The field analysis traces citations to **17 merged GitLab requests**. Neither se
 
 ## Citation
 
-Mohammadi Kia, O., and Neshati, M. *Whose answers still earn votes? Measuring recognition after posting gaps in three software communities*. Replication materials, version 1.0.0. [GitHub](https://github.com/omkia/IST/tree/v1.0.0).
+Mohammadi Kia, O., and Neshati, M. *Whose answers still earn votes? Measuring recognition after posting gaps in three software communities*. Replication materials, version 1.0.1. [GitHub](https://github.com/omkia/IST/tree/v1.0.1).
 
 Use the [citation metadata](CITATION.cff) and identify the tag or exact commit you analyzed. Please cite the original data providers when using their material. Source-specific terms continue to apply. No blanket license is granted for third-party content.
