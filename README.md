@@ -16,12 +16,14 @@ A queue of older answers can be ranked by last year’s votes. Should answers be
 
 **Three Stack Exchange sites.** At 1,000 annual places the activity filter reduced expected subsequent upvotes in all 23 site-years. On Code Review, removing two categories of site-wide change reversed the revision comparison.
 
+**Community responses and recorded work.** For the 2023 lists, 5,397 Full and 4,897 Posted answers had a dated acceptance by a different known account. The same 180 answers examined in the technical screen were checked separately for asker choices, votes and public accounts of use. These observations cannot validate every answer. A positive-time search on three Jira hosts reconciled 309 worklogs on 40 issues. Five issues linked directly to an eligible answer. Neither rule reached one of those five at 10,000 places. One bug could be traced from the discussion to the released source. See [measurements and limitations](legacy_study/bridge/README.md).
+
 ## Quick start
 
 Use 64-bit Python 3.14. The archived run used CPython 3.14.5 on Windows. The standard analysis is offline once the dependencies are installed. It does not require credentials, raw archives or model calls.
 
 ```bash
-git clone --branch v1.2.0 --depth 1 https://github.com/omkia/IST.git
+git clone --branch v1.3.0 --depth 1 https://github.com/omkia/IST.git
 cd IST
 python -m venv .venv
 ```
@@ -33,15 +35,15 @@ python -m pip install -r requirements.txt
 python reproduce.py
 ```
 
-The [runner](reproduce.py) verifies the archive, withholds 49 reference outputs and runs 24 scripts in a fresh directory. It compares all regenerated files and checks the original eight source tables, retained for continuity with [version 1.0.1](https://github.com/omkia/IST/tree/v1.0.1). Source-table numbers in the earlier release differ from the current manuscript.
+The [runner](reproduce.py) verifies the archive, withholds 53 reference outputs and runs 25 scripts in a fresh directory. It compares all regenerated files and checks the original eight source tables, retained for continuity with [version 1.0.1](https://github.com/omkia/IST/tree/v1.0.1). Source-table numbers in the earlier release differ from the current manuscript.
 
 | Command | Purpose |
 | --- | --- |
 | `python reproduce.py --verify-only` | Verify hashes without installing packages. |
-| `python reproduce.py --strict` | Require byte equality for all 49 outputs, including vector and raster figures. |
+| `python reproduce.py --strict` | Require byte equality for all 53 outputs, including vector and raster figures. |
 | `python reproduce.py --output reproduced` | Save the calculations in a directory that does not yet exist. |
 
-Keep Python assertions enabled. Numeric tolerances in the default run allow for rounding and formatting differences. If a graphic differs across systems, inspect the regenerated figure. The reference run reproduced 49 of 49 files exactly.
+Keep Python assertions enabled. Numeric tolerances in the default run allow for rounding and formatting differences. If a graphic differs across systems, inspect the regenerated figure. The reference run reproduced 53 of 53 files exactly.
 
 ## Locate the evidence
 
@@ -56,6 +58,7 @@ Keep Python assertions enabled. Numeric tolerances in the default run allow for 
 | Table 7 | [Body changes](legacy_study/revision/data/body_counts.csv) | [Revision totals](legacy_study/revision/results/edit_pooled.csv) and [tie diagnostics](legacy_study/revision/results/tie_sensitivity.csv) |
 | Technical screen and Supplements S2–S4 | [Two AI passes](legacy_study/audit/results/confusion.csv) and [recorded checks](legacy_study/ist_review/README.md) | [Estimates](legacy_study/evidence/results/precise.csv) and [sensitivity](legacy_study/ist_review/results/scope_sensitivity.csv) |
 | Original project and Supplement S5 | [Earlier field sample](legacy_study/field/README.md) | [17 original merges](legacy_study/revision/results/merge_diagnostics.csv) and [effort](legacy_study/field/results/effort.csv) |
+| Community responses and worklogs, Supplement S11 | [Grouped inputs and source verification](legacy_study/bridge/README.md) | [List totals](legacy_study/bridge/results/choices.csv), [reported experience](legacy_study/bridge/results/experience.csv), [time](legacy_study/bridge/results/work.csv) and [coverage](legacy_study/bridge/results/reach.csv) |
 
 ## Scope and reproducibility
 
@@ -69,6 +72,6 @@ The [previous release](https://github.com/omkia/IST/tree/v1.1.0) retains the ori
 
 ## Citation
 
-Mohammadi Kia, O., and Neshati, M. (2026). *Does recent author activity help prioritize Stack Overflow answers for software maintenance?*. Replication materials, version 1.2.0. [GitHub](https://github.com/omkia/IST/tree/v1.2.0).
+Mohammadi Kia, O., and Neshati, M. (2026). *Does recent author activity help prioritize Stack Overflow answers for software maintenance?*. Replication materials, version 1.3.0. [GitHub](https://github.com/omkia/IST/tree/v1.3.0).
 
 Use the [citation metadata](CITATION.cff) and identify the tag or exact commit. Cite the source data providers when using their material. Source-specific terms continue to apply. No blanket license is granted for third-party content.

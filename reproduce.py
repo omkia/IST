@@ -19,9 +19,10 @@ STEPS = [
     "ist_review/scope", "ist_review/check_browser", "field/analysis",
     "revision/diagnostics", "revision/tie_checks", "revision/check_results",
     "panel/analyze", "panel/paired", "panel/verify", "panel/capacity", "panel/capacity_check",
-    "temporal/dates", "temporal/replay", "temporal/weighted",
+    "temporal/dates", "temporal/replay", "temporal/weighted", "bridge/replay",
 ]
 GROUPS = {
+    "bridge/results": "choices experience work reach",
     "results": "annual age_rates portfolios_expanded decomposition decomposition_age",
     "audit/results": "reliability confusion labels estimates bounds crosscheck exact_edits",
     "evidence/results": "sensitivity precise ties verified_bounds",

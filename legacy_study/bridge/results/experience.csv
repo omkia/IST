@@ -1,0 +1,17 @@
+period,group,count,chosen,any_up,any_down,outsider,benefit,problem,contradictory,reports,either
+2024_25,all,180,96,180,33,68,2,0,0,2,96
+2024_25,incorrect,11,4,11,2,2,0,0,0,0,4
+2024_25,indeterminate,10,5,10,2,5,1,0,0,1,5
+2024_25,other,159,87,159,29,61,1,0,0,1,87
+through_2023,all,180,96,180,33,169,19,15,7,27,110
+through_2023,incorrect,11,4,11,2,11,2,1,0,3,6
+through_2023,indeterminate,10,5,10,2,10,3,3,2,4,6
+through_2023,other,159,87,159,29,148,14,11,5,20,98
+through_2025,all,180,96,180,33,171,20,15,7,28,110
+through_2025,incorrect,11,4,11,2,11,2,1,0,3,6
+through_2025,indeterminate,10,5,10,2,10,3,3,2,4,6
+through_2025,other,159,87,159,29,150,15,11,5,21,98
+unedited,all,180,96,180,33,171,20,15,7,28,110
+unedited,incorrect,11,4,11,2,11,2,1,0,3,6
+unedited,indeterminate,10,5,10,2,10,3,3,2,4,6
+unedited,other,159,87,159,29,150,15,11,5,21,98

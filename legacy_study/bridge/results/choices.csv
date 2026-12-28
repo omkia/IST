@@ -1,0 +1,11 @@
+set,endpoint,full,posted,posted_minus_full_pp
+inventory,chosen,5397,4897,-5
+sample,chosen,5623.85,4672.9,-9.5095
+inventory,earlier,5357,4842,-5.15
+sample,earlier,5623.85,4672.9,-9.5095
+inventory,any_up,9993,9991,-0.02
+sample,any_up,10000,10000,0
+inventory,any_down,2282,1858,-4.24
+sample,any_down,2246.88333333,1641.73333333,-6.0515
+inventory,both,2282,1858,-4.24
+sample,both,2246.88333333,1641.73333333,-6.0515

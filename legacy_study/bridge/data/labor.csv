@@ -1,0 +1,7 @@
+sample,tickets,bug,done,positive,fixed,both_done,unresolved,sec,logs,desc,untouched,after,after_logs,has_later,late,any_direct,one_parent,eligible,thread,clean,corrected,edit_after,then_clean,later_positive,same_person,from_citer,citer_clean
+all,40,21,35,29,4,28,7,2764200,309,5,27,1959600,216,30,3,7,36,5,31,25,1452000,1840800,18,23,572400,15,394200
+bugs,21,21,17,15,4,14,3,921900,96,0,15,537600,48,14,3,4,20,2,17,13,201000,530400,9,10,,,
+direct,5,2,5,5,1,5,0,1550700,173,0,4,1316700,147,4,0,5,4,5,4,4,1104300,1316700,3,4,,,
+bugs_direct,2,2,2,2,1,2,0,216000,17,0,1,212400,16,1,0,2,2,2,2,1,0,212400,0,1,,,
+thread,31,17,26,25,4,24,5,1256700,120,4,20,852600,73,22,3,6,31,4,31,18,395400,780600,12,19,,,
+without_largest,39,21,34,28,4,27,7,1526700,159,5,26,952500,91,29,3,6,36,4,31,24,444900,833700,17,22,,,

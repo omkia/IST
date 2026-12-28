@@ -1,0 +1,13 @@
+mode,bugs_only,k,tickets,full,posted
+direct,0,1000,5,0,0
+direct,0,10000,5,0,0
+direct,0,100000,5,0,1
+direct,1,1000,2,0,0
+direct,1,10000,2,0,0
+direct,1,100000,2,0,0
+thread,0,1000,31,3,1
+thread,0,10000,31,7,6
+thread,0,100000,31,14,14
+thread,1,1000,17,2,1
+thread,1,10000,17,2,3
+thread,1,100000,17,7,7
