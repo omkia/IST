@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "Please cite this release and acknowledge the original data providers."
 title: "Does recent author activity help prioritize Stack Overflow answers for software maintenance?"
 type: software
-version: "1.3.0"
+version: "1.4.0"
 repository-code: "https://github.com/omkia/IST"
-url: "https://github.com/omkia/IST/tree/v1.3.0"
+url: "https://github.com/omkia/IST/tree/v1.4.0"
 authors:
   - family-names: "Mohammadi Kia"
     given-names: "Omid"

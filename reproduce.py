@@ -20,8 +20,10 @@ STEPS = [
     "revision/diagnostics", "revision/tie_checks", "revision/check_results",
     "panel/analyze", "panel/paired", "panel/verify", "panel/capacity", "panel/capacity_check",
     "temporal/dates", "temporal/replay", "temporal/weighted", "bridge/replay",
+    "context/draw", "context/tie", "context/replay", "context/verify",
 ]
 GROUPS = {
+    "context/results": "tie_year tie_summary coverage uncertainty omissions earlier rotations independent cluster_summary",
     "bridge/results": "choices experience work reach",
     "results": "annual age_rates portfolios_expanded decomposition decomposition_age",
     "audit/results": "reliability confusion labels estimates bounds crosscheck exact_edits",
