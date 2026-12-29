@@ -25,7 +25,7 @@ A queue of older answers can be ranked by last year’s votes. Should answers be
 Use 64-bit Python 3.14. The archived run used CPython 3.14.5 on Windows. The standard analysis is offline once the dependencies are installed. It does not require credentials, raw archives or model calls.
 
 ```bash
-git clone --branch v1.4.0 --depth 1 https://github.com/omkia/IST.git
+git clone --branch v1.4.1 --depth 1 https://github.com/omkia/IST.git
 cd IST
 python -m venv .venv
 ```
@@ -42,7 +42,7 @@ The [runner](reproduce.py) verifies the archive, withholds 62 reference outputs 
 | Command | Purpose |
 | --- | --- |
 | `python reproduce.py --verify-only` | Verify hashes without installing packages. |
-| `python reproduce.py --strict` | Require byte equality for all 62 outputs, including vector and raster figures. |
+| `python reproduce.py --strict` | Require byte equality for all 63 outputs, including vector and raster figures. |
 | `python reproduce.py --output reproduced` | Save the calculations in a directory that does not yet exist. |
 
 Keep Python assertions enabled. Numeric tolerances in the default run allow for rounding and formatting differences. If a graphic differs across systems, inspect the regenerated figure. The reference run reproduced 62 of 62 files exactly.
@@ -55,7 +55,7 @@ Keep Python assertions enabled. Numeric tolerances in the default run allow for 
 | Table 2 and Figure 1 | [Eligible requests](legacy_study/panel/data/items.csv), [prior scores](legacy_study/panel/data/scores.csv) and [capacity calculations](legacy_study/panel/capacity.py) | [Counts and contrasts](legacy_study/panel/results/capacity.csv), [direction changes](legacy_study/panel/results/direction.csv) and [independent verification](legacy_study/panel/capacity_check.py) |
 | Table 3 | [Citation readings](legacy_study/panel/data/context.csv), [file-path counts](legacy_study/panel/data/paths.csv) and [effort screen](legacy_study/panel/data/issue_time.csv) | [Subgroups](legacy_study/panel/results/paired.csv), [sensitivity](legacy_study/panel/results/sensitivity.csv) and [omissions](legacy_study/panel/results/paired_omissions.csv) |
 | Table 4 and Supplement S10 | [Sampling plan](legacy_study/temporal/PLAN.md), [frozen score frequencies](legacy_study/temporal/data/histogram.csv) and [linked requests](legacy_study/temporal/data/requests.csv) | [Later rankings](legacy_study/temporal/results/temporal.csv), [sampling uncertainty](legacy_study/temporal/results/weighted.csv) and [selection on merge status](legacy_study/temporal/results/merge_conditioning.csv) |
-| Table 5 | [2026 selection and tag index](legacy_study/context/README.md) | [Coverage](legacy_study/context/results/coverage.csv), [sampling errors](legacy_study/context/results/uncertainty.csv), [title rotations](legacy_study/context/results/rotations.csv) and [concentration](legacy_study/context/results/cluster_summary.csv) |
+| Table 5 | [2026 selection and tag index](legacy_study/context/README.md) | [Coverage](legacy_study/context/results/coverage.csv), [sampling errors](legacy_study/context/results/uncertainty.csv), [title rotations](legacy_study/context/results/rotations.csv) [tie-order checks](legacy_study/context/results/capacity_bounds.csv) and [concentration](legacy_study/context/results/cluster_summary.csv) |
 | Table 6 | [Site and year lists](legacy_study/audit/results/site_lists.csv) | [Original source Table 6](paper_tables.md) and [table checks](check_tables.py) |
 | Table 7 and tie comparison | [Tie calculations](legacy_study/context/results/tie_summary.csv) and [benchmarks](legacy_study/ist_review/benchmarks.py) | [Vote comparisons](legacy_study/ist_review/results/comparison_summary.csv) and [tie bounds](legacy_study/evidence/results/verified_bounds.csv) |
 | Table 8 | [Body changes](legacy_study/revision/data/body_counts.csv) | [Revision totals](legacy_study/revision/results/edit_pooled.csv) and [tie diagnostics](legacy_study/revision/results/tie_sensitivity.csv) |
@@ -75,6 +75,6 @@ The [2015–2025 release](https://github.com/omkia/IST/tree/v1.3.0) retains the 
 
 ## Citation
 
-Mohammadi Kia, O., and Neshati, M. (2026). *Does recent author activity help prioritize Stack Overflow answers for software maintenance?*. Replication materials, version 1.4.0. [GitHub](https://github.com/omkia/IST/tree/v1.4.0).
+Mohammadi Kia, O., and Neshati, M. (2026). *Does recent author activity help prioritize Stack Overflow answers for software maintenance?*. Replication materials, version 1.4.1. [GitHub](https://github.com/omkia/IST/tree/v1.4.1).
 
 Use the [citation metadata](CITATION.cff) and identify the tag or exact commit. Cite the source data providers when using their material. Source-specific terms continue to apply. No blanket license is granted for third-party content.

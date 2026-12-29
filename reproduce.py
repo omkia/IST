@@ -23,7 +23,7 @@ STEPS = [
     "context/draw", "context/tie", "context/replay", "context/verify",
 ]
 GROUPS = {
-    "context/results": "tie_year tie_summary coverage uncertainty omissions earlier rotations independent cluster_summary",
+    "context/results": "tie_year tie_summary coverage uncertainty omissions earlier rotations independent cluster_summary capacity_bounds",
     "bridge/results": "choices experience work reach",
     "results": "annual age_rates portfolios_expanded decomposition decomposition_age",
     "audit/results": "reliability confusion labels estimates bounds crosscheck exact_edits",

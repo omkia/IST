@@ -1,6 +1,37 @@
 """Independent check by sorting each tier into score groups and consuming its budget."""
 import math,collections
 from tie import read,save,D,F
+def capacity_bounds(base, current):
+    """Sufficient strict order for every tie order, using only frozen inputs."""
+    earlier = [dict(bot=int(t['bot']), posted=int(t['posted']), score=int(t['recent']))
+               for t in read('../temporal/data/requests')]
+    spans = []
+    for sample, records in [('2024-2025', earlier), ('2026', current)]:
+        targets = [t for t in records if not t['bot']]
+        intervals = []
+        for j in (0, 1):
+            ranks = []
+            for t in targets:
+                if j == 1 and not t['posted']:
+                    continue
+                score = t['score']
+                ahead = sum(pair[j] for s, pair in base.items() if s > score)
+                ranks.append((ahead + 1, ahead + base[score][j]))
+            intervals.append(ranks)
+        for k in range(1000, 10001):
+            (fmin, fmax), (pmin, pmax) = [
+                (sum(b <= k for a, b in ranks), sum(a <= k for a, b in ranks))
+                for ranks in intervals]
+            order = 'full' if fmin > pmax else 'posted' if pmin > fmax else 'unresolved'
+            if not spans or spans[-1]['sample'] != sample or spans[-1]['order'] != order:
+                spans.append(dict(sample=sample, requests=len(targets), order=order, first=k, last=k))
+            spans[-1]['last'] = k
+            if sample == '2026' and k == 10000:
+                assert (fmin, fmax, pmin, pmax) == (8, 8, 5, 6)
+    assert [s['first'] for s in spans if s['last'] == 10000 and s['order'] == 'full'] == [8432, 1187]
+    assert sum(s['last'] - s['first'] + 1 for s in spans) == 18002
+    save('capacity_bounds', spans)
+
 def check():
     t=[{k:int(v) for k,v in row.items()} for row in read('data/targets')]
     ref=read('results/coverage')
@@ -8,6 +39,7 @@ def check():
     for r in read('data/frequencies'):
         freq[int(r['tag'])][int(r['score'])]=(int(r['n']),int(r['m']))
     base={int(r['score']):(int(r['full']),int(r['posted'])) for r in read('../temporal/data/histogram') if r['horizon']=='recent'}
+    capacity_bounds(base, t)
     groups={}
     for tag in [0,*freq.keys()]:
         values=[]
