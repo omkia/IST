@@ -19,7 +19,7 @@ def run():
             if f.startswith('results/'):continue
             (root/f).parent.mkdir(exist_ok=True,parents=True)
             shutil.copyfile(D/f,root/f)
-        for stem in ('study','checks','deadlines','calculator'):
+        for stem in ('study','checks','deadlines','calculator','feedback/additional','feedback/verify'):
             subprocess.run([sys.executable,'-B',str(root/(stem+'.py'))],check=True,cwd=root)
         wanted={f for f in manifest if f.startswith('results/')}
         assert wanted=={'results/'+p.name for p in (root/'results').iterdir()}

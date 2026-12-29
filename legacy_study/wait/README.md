@@ -1,10 +1,14 @@
 # When is it worth waiting for clarification on older software answers?
 
-**Replication release 2.0.0** · Omid Mohammadi Kia and Mahmood Neshati · Shahid Beheshti University
+**Replication release 2.1.0** · Omid Mohammadi Kia and Mahmood Neshati · Shahid Beheshti University
 
 This study concerns a choice after someone questions an older software answer. The forecast estimates whether its owner will comment or edit. A separate simulation asks how long it might be worth waiting. No participants were recruited, surveyed or assigned to an intervention. No helpfulness, repair time or productivity observation was fabricated. Counts of simulation draws do not increase the empirical sample.
 
 [Protocol](PLAN.md) · [Input sources](sources.csv) · [Forecast scores](results/forecast.csv) · [Decision scenarios](results/hypothetical_grid.csv) · [Simulation check](results/simulation.csv) · [Timing figure](results/waiting.pdf)
+
+## Feedback and transfer across thirteen communities
+
+The [feedback extension](feedback/README.md) tests the fixed forecasts on eight additional sites, with both case and site weights. It links timely owner actions on all thirteen sites to later reports from the same prompting account. [Outcome counts](results/evidence.csv) distinguish working results from clarification and polite acknowledgments. Unobserved feedback remains unknown. See the [paired differences](results/site_contrasts.csv), [credit scenarios](results/report_scenarios.csv) and [additional source manifest](feedback/sources.csv). The calculator and original five-site results are unchanged from v2.0.0. The archive instructions below describe the initial five sites.
 
 ## Reproduce the study
 

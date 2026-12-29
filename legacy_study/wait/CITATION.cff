@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "Please cite this release and acknowledge the original data providers."
 title: "When is it worth waiting for clarification on older software answers?"
 type: software
-version: "2.0.0"
+version: "2.1.0"
 repository-code: "https://github.com/omkia/IST"
-url: "https://github.com/omkia/IST/tree/v2.0.0"
+url: "https://github.com/omkia/IST/tree/v2.1.0"
 authors:
   - family-names: "Mohammadi Kia"
     given-names: "Omid"

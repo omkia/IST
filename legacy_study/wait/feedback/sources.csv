@@ -1,0 +1,9 @@
+site,bytes,sha1,url
+emacs,61053450,bcbb27a96fd8b43fb688640fb307f81bc20f2cfb,https://archive.org/download/stackexchange/emacs.stackexchange.com.7z
+vi,36803953,b36e433e385b239aff931fdc50399f0b6988a7de,https://archive.org/download/stackexchange/vi.stackexchange.com.7z
+craftcms,25561985,6903813e6385fb4404aa44911b4ffbc2522f72c1,https://archive.org/download/stackexchange/craftcms.stackexchange.com.7z
+sitecore,29719800,87f69c52783714d77db4fb8ba9b6103a41617c1e,https://archive.org/download/stackexchange/sitecore.stackexchange.com.7z
+joomla,18276737,c1d7b06746380cfa36f55205d9df6e7e4082b320,https://archive.org/download/stackexchange/joomla.stackexchange.com.7z
+scicomp,37462189,bb4932ada9eedf3a9e1fb7dd94a6e6c73aa029de,https://archive.org/download/stackexchange/scicomp.stackexchange.com.7z
+datascience,89531447,b1f088cd1cb31568c35bf63ef0a67b361fe4d5aa,https://archive.org/download/stackexchange/datascience.stackexchange.com.7z
+computergraphics,12573559,601801ecb6729fbf84c5782938aa6115865c96ae,https://archive.org/download/stackexchange/computergraphics.stackexchange.com.7z
