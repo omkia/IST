@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waiting for clarification · Scenario calculator</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.53 system-ui,sans-serif;background:#f2f5f4;color:#142f40;margin:0}main{max-width:1080px;padding:3rem 4%;margin:auto}h1{font:700 clamp(30px,5vw,47px)/1.13 Georgia,serif;letter-spacing:-.03em;max-width:800px;margin:12px 0 15px}p{margin:8px 0 18px;max-width:800px}header{font-weight:750;color:#09685e;font-size:13px;letter-spacing:.11em}section{display:grid;grid-template-columns:1fr 1.45fr;gap:25px;margin:2rem 0}article,form{padding:1.55rem;background:white;border-radius:12px;border:1px solid #d5dfdd}label,select,output{display:block}label{font-weight:620;font-size:15px;margin-bottom:18px}select{font:inherit;width:100%;margin-top:5px;border:1px solid #aec1c1;background:white;color:#142f40;padding:.6rem;border-radius:5px}input{width:100%;accent-color:#08665d}output{float:right;color:#08665d}button{background:white;border-radius:6px;border:1px solid #96aba9;padding:7px 12px;color:#0a5d53;font-weight:bold}h2{font-size:23px;margin:0 0 5px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:18px 0}td,th{text-align:right;padding:10px 6px;border-bottom:1px solid #d7e2e0}td:first-child,th:first-child{text-align:left}th{font-size:13px}tr.chosen{background:#dff3ea;color:#075b50;font-weight:bold}.small{color:#506472;font-size:14px}.accent{color:#8e421f}.prompt{margin-top:20px;border-top:1px solid #c3d6d3;padding-top:12px}@media(max-width:780px){section{grid-template-columns:1fr}main{padding:1.4rem 3%}form,article{padding:14px}td,th{padding:10px 3px;font-size:13px}}</style>
+<main><header>SOFTWARE MAINTENANCE &nbsp; / &nbsp; RESEARCH SIMULATION</header>
+<h1>What would make waiting worthwhile?</h1>
+<p>Explore a hypothetical decision after someone questions an older software answer. The forecast comes from 1,882 historical cases on Software Engineering and Code Review. You supply the cost and usefulness assumptions.</p>
+<section><form id="form">
+<label>Author posted in the past year<select id="post"><option value="1" selected>Yes</option><option value="0">No</option></select></label>
+<label>Last comment anywhere on the site<select id="recent"><option value="2">Within 30 days</option><option value="1">31–365 days ago</option><option value="0">Older or none recorded</option></select></label>
+<label>Comment on this answer within 30 days<select id="focal"><option value="0">No</option><option value="1">Yes</option></select></label>
+<label><output id="qout"></output>Chance that activity suffices<input type="range" min="0" max="100" step="1" value="50" id="q"></label>
+<label><output id="cout"></output>Delay cost per day<input type="range" min="0" max="200" value="20" id="c"></label>
+<button type="reset">Reset assumptions</button>
+</form>
+<article aria-live="polite">
+<header>SIMULATED CHOICE</header><h2 id="choice"></h2><p id="caption" class="small"></p>
+<table><thead><tr><th>Deadline</th><th>Activity</th><th>Days¹</th><th>Value²</th></tr></thead><tbody id="grid"></tbody></table>
+<p id="break"></p>
+<p class="small">¹ Mean delay, including the full wait when no owner action occurs. Activity is an owner comment or body edit on this answer.</p>
+<p class="small">² Expected net benefit in units of one independent review. Value equals the probability of an action times the assumed chance it suffices, less daily cost times mean delay. The highlighted decision has the highest modeled value. Ties favor shorter waits.</p>
+</article></section>
+<p class="prompt accent"><strong>Research illustration only.</strong> Neither the duration of a real investigation nor the usefulness of a reply was measured. An urgent issue can require immediate action. The flexible choice of deadline is exploratory.</p>
+<p class="small">No user data are collected. All calculations run offline. Version 2.0.0 · Omid Mohammadi Kia and Mahmood Neshati</p></main>
+<script>
+const rates=DATA_HERE;
+function choose(key,q,c){
+ let a=[{d:0,n:0,p:0,m:0,v:0}];
+ for(const d of [1,7,30]){const [n,p,m]=rates[d+'-cross-'+key];a.push({d,n,p,m,v:p*q-c*m})}
+ return {rows:a,winner:a.reduce((x,y)=>x.v>=y.v?x:y)}
+}
+const el=id=>document.getElementById(id);
+function update(){
+ const focal=el('focal');focal.disabled=el('recent').value!=='2';if(focal.disabled)focal.value='0';
+ const key=6*Number(el('post').value)+2*Number(el('recent').value)+Number(focal.value);
+ const q=Number(el('q').value)/100,c=Number(el('c').value)/1000;
+ el('qout').textContent=(100*q).toFixed(0)+'%';el('cout').textContent=c.toFixed(3);
+ const {rows,winner}=choose(key,q,c);
+ el('choice').textContent=winner.d===0?'Investigate now':winner.d===1?'Wait up to one day':'Wait up to '+winner.d+' days';
+ el('caption').textContent='Combined forecast from '+rows[1].n+' cases in this group, smoothed with 20 observations at the overall training mean.';
+ el('grid').innerHTML=rows.map(r=>'<tr class="'+(r===winner?'chosen':'')+'"><td>'+(r.d?r.d===1?'1 day':r.d+' days':'Now')+'</td><td>'+(r.d?(100*r.p).toFixed(1)+'%':'—')+'</td><td>'+r.m.toFixed(2)+'</td><td>'+r.v.toFixed(3)+'</td></tr>').join('');
+ const b=c*rows[2].m/rows[2].p;
+ el('break').textContent=b>=1?'Even certain sufficiency cannot justify a seven-day wait at this cost.':'To beat immediate review, a seven-day wait requires sufficiency above '+(b*100).toFixed(1)+'%.';
+}
+el('form').addEventListener('input',update);el('form').addEventListener('reset',()=>setTimeout(update,1));update();
+</script></html>

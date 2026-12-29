@@ -1,0 +1,6 @@
+site,n,before,after,both,after_only
+softwareengineering,333,11,88,3,85
+codereview,88,4,30,3,27
+sqa,13,0,2,0,2
+devops,28,2,4,0,4
+dba,484,9,174,7,167
